@@ -8,7 +8,7 @@ Front
  Vladimir
 
 Back
- Jose - 
+ Jose
  Juan
 
 Orquestador
@@ -17,6 +17,11 @@ Orquestador
 
 Arquitectura
  Todos
+ Definir los requisitos
+
+
+
+
 
 
 
